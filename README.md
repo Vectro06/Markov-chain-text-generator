@@ -1,7 +1,5 @@
-# Markov-Kedjor
-Vi gör projekt med markov kedjor
+# Markov chains
 
-## Idé
-Spara position av ord i matrisen med en dictionary
-Ta in en fil och kolla hur ofta varje ord följs av ett visst annat ord. 
-Denna statistik används för att beräkna sannolikheterna för den raden (ordet) i matrisen.
+Simple text-generator that can take multiple words in order as context and then use in probabilistic matrices to 
+choose what words should follow and thereby create sentences. The text files are fed into the program and the code
+can be tweaked to change the output. Version 2 file takes more context.
